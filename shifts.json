@@ -35,13 +35,6 @@
     "description": "q: 01.13 Betriebsversammlung"
   },
   {
-    "start": "2026-11-10T12:00:00",
-    "end": "2026-11-10T16:00:00",
-    "location": "12: UCI Ruhr Park (RP)",
-    "title": "q: 09.2 GBR/KBR",
-    "description": "q: 09.2 GBR/KBR"
-  },
-  {
     "start": "2026-11-12T16:00:00",
     "end": "2026-11-12T20:00:00",
     "location": "12: UCI Ruhr Park (RP)",
@@ -105,13 +98,6 @@
     "description": "q: 01.03 Platzanweiser (Usher)"
   },
   {
-    "start": "2026-11-27T12:00:00",
-    "end": "2026-11-27T15:00:00",
-    "location": "12: UCI Ruhr Park (RP)",
-    "title": "q: 09.2 GBR/KBR",
-    "description": "q: 09.2 GBR/KBR"
-  },
-  {
     "start": "2026-11-28T16:00:00",
     "end": "2026-11-28T23:45:00",
     "location": "12: UCI Ruhr Park (RP)",
@@ -131,5 +117,26 @@
     "location": "12: UCI Ruhr Park (RP)",
     "title": "q: 09.2 GBR/KBR",
     "description": "q: 09.2 GBR/KBR"
+  },
+  {
+    "start": "2026-12-03T16:00:00",
+    "end": "2026-12-03T20:00:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.02 F&B",
+    "description": "q: 01.02 F&B"
+  },
+  {
+    "start": "2026-12-04T10:00:00",
+    "end": "2026-12-04T16:00:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 09.2 GBR/KBR",
+    "description": "q: 09.2 GBR/KBR"
+  },
+  {
+    "start": "2026-12-07T15:30:00",
+    "end": "2026-12-07T21:00:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.02 F&B",
+    "description": "q: 01.02 F&B"
   }
 ]
