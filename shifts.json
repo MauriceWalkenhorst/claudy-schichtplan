@@ -56,6 +56,13 @@
     "description": "q: 01.02 F&B"
   },
   {
+    "start": "2026-12-09T11:15:00",
+    "end": "2026-12-09T19:15:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 09.2 GBR/KBR",
+    "description": "q: 09.2 GBR/KBR"
+  },
+  {
     "start": "2026-12-10T09:00:00",
     "end": "2026-12-10T18:00:00",
     "location": "12: UCI Ruhr Park (RP)",
@@ -75,5 +82,47 @@
     "location": "12: UCI Ruhr Park (RP)",
     "title": "q: 01.02 F&B",
     "description": "q: 01.02 F&B"
+  },
+  {
+    "start": "2026-12-26T16:00:00",
+    "end": "2026-12-26T23:45:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.04 Kinokasse (Boxoffice)",
+    "description": "q: 01.04 Kinokasse (Boxoffice)"
+  },
+  {
+    "start": "2026-12-28T09:00:00",
+    "end": "2026-12-28T16:15:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.04 Kinokasse (Boxoffice)",
+    "description": "q: 01.04 Kinokasse (Boxoffice)"
+  },
+  {
+    "start": "2026-12-29T19:00:00",
+    "end": "2026-12-30T00:30:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.03 Platzanweiser (Usher)",
+    "description": "q: 01.03 Platzanweiser (Usher)"
+  },
+  {
+    "start": "2027-01-02T16:30:00",
+    "end": "2027-01-02T21:00:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.02 F&B",
+    "description": "q: 01.02 F&B"
+  },
+  {
+    "start": "2027-01-04T15:30:00",
+    "end": "2027-01-04T21:00:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: 01.02 F&B",
+    "description": "q: 01.02 F&B"
+  },
+  {
+    "start": "2027-01-06T13:30:00",
+    "end": "2027-01-06T21:30:00",
+    "location": "12: UCI Ruhr Park (RP)",
+    "title": "q: [*] 01.02 F&B",
+    "description": "q: [*] 01.02 F&B"
   }
 ]
